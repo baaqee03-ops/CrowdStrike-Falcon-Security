@@ -1,0 +1,7 @@
+hostname,operating_system,sensor_installed,sensor_status
+LAB-WIN11-01,Windows 11,Yes,Online
+LAB-WIN11-02,Windows 11,Yes,Online
+LAB-SERVER-01,Windows Server 2022,Yes,Online
+LAB-SERVER-02,Windows Server 2022,Yes,Offline
+LAB-WIN11-03,Windows 11,No,Missing
+LAB-LINUX-01,Ubuntu,Yes,Online
