@@ -1,0 +1,38 @@
+
+[
+    {
+        "detection_id": "DET-001",
+        "hostname": "LAB-WIN11-01",
+        "severity": "Critical",
+        "description": "Possible ransomware activity",
+        "status": "Open"
+    },
+    {
+        "detection_id": "DET-002",
+        "hostname": "LAB-SERVER-01",
+        "severity": "High",
+        "description": "Suspicious PowerShell execution",
+        "status": "Open"
+    },
+    {
+        "detection_id": "DET-003",
+        "hostname": "LAB-WIN11-02",
+        "severity": "Medium",
+        "description": "Unexpected scheduled task",
+        "status": "Open"
+    },
+    {
+        "detection_id": "DET-004",
+        "hostname": "LAB-WIN11-03",
+        "severity": "Low",
+        "description": "Unusual process activity",
+        "status": "Closed"
+    },
+    {
+        "detection_id": "DET-005",
+        "hostname": "LAB-SERVER-02",
+        "severity": "High",
+        "description": "Suspicious authentication activity",
+        "status": "Open"
+    }
+]
